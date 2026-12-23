@@ -1,0 +1,17 @@
+---
+description: Dependency governance — minimal installs, licenses, YP venv, no speculative AI stacks
+alwaysApply: false
+---
+
+# Dependencies
+
+- Python 3.11 compatibility required.
+- Keep dependencies minimal; no speculative future stacks (PyTorch, Whisper, Pipecat, TTS) until the approved phase.
+- Verify maintenance, compatibility, and commercial licenses for libraries, models, and voice weights.
+- Consider CPU vs GPU packages separately.
+- Explicit owner approval for dependency changes.
+- Install only into the project venv (`YP/` on Windows); never global.
+- Preserve the existing `YP` environment.
+- Prefer reproducible pins/ranges in `requirements.txt`.
+- Do not silently downgrade packages to suppress warnings.
+- Do not permanently disable TLS for package installs.

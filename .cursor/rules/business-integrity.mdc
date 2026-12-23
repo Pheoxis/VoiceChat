@@ -1,0 +1,27 @@
+---
+description: Deterministic business truth — prices, availability, bookings and transfers must never be invented
+alwaysApply: true
+---
+
+# Business Integrity
+
+## Never invent
+
+- Apartment prices, price per m², discounts
+- Apartment or investment availability
+- Investment details not present in authoritative data
+- Meeting / calendar availability
+- Appointment confirmations
+- Telephone transfer success
+
+## Required behavior
+
+- Business facts come only from authoritative structured sources (services / repositories / verified integrations).
+- Validate all tool arguments before execution.
+- Require **explicit customer confirmation** before creating an appointment.
+- Confirm appointments only after a **successful** calendar operation result.
+- Confirm transfers only after a **successful** telephony result.
+- Protect against duplicate bookings; handle stale data explicitly.
+- Provide human fallback when information cannot be verified.
+- Keep business operations deterministic and auditable.
+- Do not create mocks that falsely report successful bookings or call transfers.

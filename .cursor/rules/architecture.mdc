@@ -1,0 +1,24 @@
+---
+description: Modular monolith boundaries, provider adapters, ADRs, and safe architectural evolution
+alwaysApply: false
+---
+
+# Architecture
+
+## Boundaries
+
+- Keep API, domain, services, repositories, and integrations separated.
+- Business logic must not depend on concrete AI providers.
+- Use provider interfaces/adapters for LLM, STT, TTS, CRM, calendar, telephony.
+- Dependency direction: outer layers depend inward on domain abstractions.
+- Avoid circular imports.
+
+## Evolution
+
+- No premature microservices.
+- No unnecessary abstraction layers.
+- Document significant decisions as ADRs under `docs/adr/`.
+- No silent architectural changes — update ARCHITECTURE.md and PROJECT_STATUS.
+- Prefer the smallest change that preserves boundaries.
+
+When changing structure, read `docs/ARCHITECTURE.md` and existing ADRs first.

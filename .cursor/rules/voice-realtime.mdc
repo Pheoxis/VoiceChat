@@ -1,0 +1,23 @@
+---
+description: Future realtime voice pipeline requirements — streaming, barge-in, latency, session isolation
+alwaysApply: false
+---
+
+# Voice Realtime (Future Requirements)
+
+Guidance for later phases. **Do not implement the voice pipeline in Phase 0.x.**
+
+Design toward:
+
+- Streaming audio in/out with low latency
+- VAD and end-of-turn detection
+- Barge-in with cancellation propagation
+- Bounded queues and backpressure
+- Audio format validation
+- Session isolation between concurrent calls
+- Deterministic audio resource cleanup
+- Natural Polish pronunciation (dates, prices, areas)
+- Measured end-to-end latency (p50/p95) — never invent numbers
+- Graceful failure and human fallback when AI is unavailable
+
+When implementing voice work, activate skills `realtime-voice-pipeline`, `speech-to-text`, `text-to-speech`, and `performance-benchmarking`.

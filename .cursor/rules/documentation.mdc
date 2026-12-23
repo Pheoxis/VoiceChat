@@ -1,0 +1,16 @@
+---
+description: Documentation update obligations for README, architecture, status, roadmap and ADRs
+globs: "docs/**/*.md,README.md,AGENTS.md"
+alwaysApply: false
+---
+
+# Documentation
+
+- Update `README.md` when install/run instructions change.
+- Update `docs/ARCHITECTURE.md` when architecture changes.
+- Update `docs/PROJECT_STATUS.md` after each completed task.
+- Update `docs/ROADMAP.md` when phase status changes.
+- Add ADRs under `docs/adr/` for important architectural decisions.
+- Document assumptions and limitations.
+- No invented benchmark results.
+- No undocumented breaking changes.

@@ -1,0 +1,18 @@
+---
+description: Python 3.11 quality standards — typing, async, exceptions, pathlib, Ruff, Pydantic v2
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Python Quality
+
+- Target Python **3.11**; use modern syntax appropriate for 3.11.
+- Type-hint public functions and methods.
+- One clear responsibility per function/class.
+- Pydantic v2 for boundary validation and settings.
+- Prefer async I/O for network/DB; never block the event loop with sync I/O.
+- Explicit exception handling; no bare `except:`; no silent suppression.
+- Avoid unnecessary global mutable state; use DI / factories where appropriate.
+- Use `pathlib.Path` for filesystem paths.
+- Keep code Ruff-compatible (`ruff check` / `ruff format`).
+- Meaningful docstrings for public interfaces.

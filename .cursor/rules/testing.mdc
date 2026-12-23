@@ -1,0 +1,18 @@
+---
+description: Testing standards — pytest honesty, synthetic data, mocks, regression and failure coverage
+globs: "tests/**/*.py,**/test_*.py"
+alwaysApply: false
+---
+
+# Testing
+
+- Unit-test business logic; integration-test module/API boundaries.
+- Add regression tests for bug fixes.
+- Use synthetic fixtures only — never real customer data.
+- Mock external integrations in unit tests.
+- Cover success and failure paths; include timeout/cancellation where relevant.
+- Never delete failing tests to make the suite pass.
+- Never claim tests passed without actually running them.
+- Report skipped tests and warnings honestly.
+- Avoid arbitrary or invented coverage claims.
+- Interpreter: `.\YP\Scripts\python.exe` on Windows.

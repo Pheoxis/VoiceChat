@@ -1,0 +1,38 @@
+---
+description: Core product vision, phase discipline, language, and engineering principles for Voice_chat_YP
+alwaysApply: true
+---
+
+# Voice_chat_YP — Project Core
+
+## Vision
+
+Commercial on-premise Voice AI for Polish real-estate sales: natural phone dialog, verified apartment search, lead qualification, calendar booking, and human call transfer.
+
+## Scope control
+
+- Implement **only** the currently approved phase.
+- Do **not** start the next phase without explicit owner approval.
+- Do not invent Phase 1+ features during Phase 0.x work.
+
+## Language
+
+- Communicate with the user in **Polish**.
+- Write code, identifiers, comments, commit messages, and skill/rule technical content identifiers in **English**.
+
+## Platform
+
+- Python **3.11** compatibility required.
+- Preserve existing Windows venv **`YP/`** — do not recreate, delete, or replace it.
+- On Ubuntu use a separate `.venv`.
+- Bind development servers to `127.0.0.1` by default.
+
+## Architecture stance
+
+- Modular monolith; no premature microservices.
+- SOLID, DRY, KISS; production-oriented, not tutorial code.
+- Prefer focused diffs; avoid unrelated refactors.
+
+## Related rules
+
+Specialized constraints live in sibling rules (`local-first`, `security-privacy`, `business-integrity`, `architecture`, etc.). Do not weaken those constraints here.

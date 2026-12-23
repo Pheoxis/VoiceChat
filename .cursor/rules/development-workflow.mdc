@@ -1,0 +1,35 @@
+---
+description: Mandatory engineering workflow, approval gates, and anti-automation constraints
+alwaysApply: false
+---
+
+# Development Workflow
+
+## Steps
+
+1. Inspect the repository and relevant docs.
+2. Understand requirements and current phase.
+3. Identify applicable rules and skills.
+4. Plan the smallest complete change.
+5. Implement.
+6. Review for correctness, security, architecture.
+7. Test with the project interpreter.
+8. Document status/docs/ADRs as needed.
+9. Report **actual** command results.
+
+## Require explicit owner approval before
+
+- Starting a new development phase
+- Adding major dependencies
+- Changing AI models or providers
+- Modifying architecture or database technology
+- Running destructive commands
+- External network operations involving private data
+- Installing external MCP servers
+- Modifying system-wide configuration
+
+## Do not
+
+- Automatically commit or push
+- Expand scope into the next phase
+- Install packages globally

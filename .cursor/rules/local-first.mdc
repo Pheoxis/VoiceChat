@@ -1,0 +1,25 @@
+---
+description: Local-first AI runtime constraints — no cloud LLM/STT/TTS/embeddings or hidden fallbacks
+alwaysApply: true
+---
+
+# Local-First AI Runtime
+
+## Mandatory
+
+- All LLM inference runs **locally** (Ollama, llama.cpp, or approved local runtime).
+- All STT, TTS, VAD, and embeddings run **locally**.
+- No OpenAI / Anthropic / other commercial cloud AI inference APIs for product runtime.
+- No hidden cloud fallback when local models fail.
+- No external runtime telemetry without explicit owner approval.
+
+## Integrations
+
+- Calendar, CRM, and telephony may use external systems **only** via explicit adapters and configuration.
+- Network access for non-AI integrations must be documented and configurable.
+
+## Development vs runtime
+
+- Cursor / Grok Build may use external AI services during **development**.
+- Never claim that using Cursor makes development or the product fully private.
+- Distinguish development-time tools from production runtime dependencies.
